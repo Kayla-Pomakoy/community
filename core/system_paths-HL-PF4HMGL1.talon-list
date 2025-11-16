@@ -1,0 +1,16 @@
+list: user.system_paths
+hostname: HL-PF4HMGL1
+-
+user: C:\Users\KP
+desktop: C:\Users\KP\Desktop
+desk: C:\Users\KP\Desktop
+documents: C:\Users\KP\Documents
+docks: C:\Users\KP\Documents
+downloads: C:\Users\KP\Downloads
+music: C:\Users\KP\Music
+pictures: C:\Users\KP\Pictures
+videos: C:\Users\KP\Videos
+talon home: C:\Users\KP\AppData\Roaming\talon
+talon recordings: C:\Users\KP\AppData\Roaming\talon\recordings
+talon user: C:\Users\KP\AppData\Roaming\talon\user
+profile: C:\Users\KP
